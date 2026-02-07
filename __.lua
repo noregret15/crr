@@ -8,7 +8,7 @@ local function Init()
     SC.ResetOnSpawn = false
 
     local __Index = {
-        ["Main_Font"] = Enum.Font.AmaticSC,
+        ["Main_Font"] = Enum.Font.Code,
         ["Main_Color"] = Color3.new(0.1, 0.1, 0.1),
         ["Main_Border"] = Color3.new(0.2, 0.2, 0.2),
         ["Main_Accent"] = Color3.new(0, 0.5, 1),
@@ -34,25 +34,16 @@ local function Init()
         local Window = Create("Frame", {
             Name = "__window_"..windowName,
             Parent = SC,
-            Size = UDim2.new(0, 900, 0, 650),
+            Size = UDim2.new(0, 750, 0, 650),
             Position = UDim2.new(0.5, -450, 0.5, -325),
             BackgroundColor3 = __Index.Main_Color,
-            BorderSizePixel = 0,
-        })
-
-        local BorderIn = Create("Frame", {
-            Name = "__border",
-            Parent = Window,
-            Size = UDim2.new(1, 0, 1, 0),
-            Position = UDim2.new(0, 0, 0, 0),
-            BackgroundColor3 = __Index.Main_Border,
             BorderSizePixel = 0,
         })
 
         local TextFrame = Create("Frame", {
             Name = "__textFrame",
             Parent = Window,
-            Size = UDim2.new(1, 0, 0, 50),
+            Size = UDim2.new(1, 0, 0, 10),
             Position = UDim2.new(0, 0, 0, 0),
             BackgroundColor3 = __Index.Main_Accent,
             BorderSizePixel = 0,
@@ -67,7 +58,7 @@ local function Init()
             Text = windowName,
             Font = __Index.Main_Font,
             TextColor3 = Color3.new(1, 1, 1),
-            TextSize = 16,
+            TextSize = 26,
             TextScaled = false,
             TextXAlignment = Enum.TextXAlignment.Left,
             TextYAlignment = Enum.TextYAlignment.Center,
