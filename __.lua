@@ -92,4 +92,4 @@ local function Init()
     return Library
 end
 
-return Init
+return Init()
